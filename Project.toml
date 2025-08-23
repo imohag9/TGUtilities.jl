@@ -1,7 +1,7 @@
 name = "TGUtilities"
 uuid = "1dd67762-4b32-405f-9bee-7f799fc95d8b"
 authors = ["imohag9 <souidi.hamza90@gmail.com> and contributors"]
-version = "1.0.0-DEV"
+version = "0.1.0"
 
 [deps]
 Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
